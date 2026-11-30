@@ -91,7 +91,12 @@ P <- list(
   kulutus_tuontisisalto = c(0.30, 0.30, 0.30),
 
   # --- Rakennusvaihe: verotulot (M€ per 12 mrd. €) --------------------------
-  rak_yhteisovero_12    = c(25, 42, 60),    # urakoitsijat, toimittajat [M]
+  # Urakoitsijoiden/toimittajien yhteisövero: kotimaisen toimitusketjun
+  # laskutus (2 500 M€) x liikevoittomarginaali (5-12 %) x yhteisoveroaste
+  # (18 %, voimassa verovuodesta 2027 alkaen - laki hyvaksytty eduskunnassa
+  # 6.11.2026, alensi 20 %:sta). Alkuperaiset 20 %:n kannalla lasketut
+  # 25/42/60 skaalattu kertoimella 18/20 = 0,9. [M, 18 %:iin paivitetty]
+  rak_yhteisovero_12    = c(22.5, 37.8, 54),    # urakoitsijat, toimittajat
   rak_alv_12            = c(20, 33, 45),    # nettona, työntekijöiden kulutus [M]
   # Tulovero koko rakennusvaiheen tyollisyydesta - suorat JA aliurakoitsija-
   # ketjun epasuorat tyontekijat (n. 14 772 htv per 12 mrd. e, 1231 htv/mrd. e
@@ -159,7 +164,9 @@ P <- list(
   tuontisahko_osuus     = c(0.15, 0.10, 0.05),
 
   # --- Käyttövaihe: verotulot -----------------------------------------------
-  yhteisoveroaste       = 0.20,                # [M]
+  # Yhteisoveroaste 18 % verovuodesta 2027 alkaen (aiempi 20 %),
+  # eduskunnan 6.11.2026 hyvaksyma laki. [M, paivitetty]
+  yhteisoveroaste       = 0.18,
   yhteisovero_kunnat    = 1 / 3,               # kuntien jako-osuus [M]
   kaytto_alv_12         = c(3, 7, 11),         # M€ / v per 12 mrd. [M]
   # Tulovero koko kayttovaiheen tyollisyydesta - suorat JA epasuorat/

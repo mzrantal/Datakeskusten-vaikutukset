@@ -111,15 +111,17 @@ P <- list(
   # todennakoisesti my os Suomessa verovelvollisia, joten my os heidan
   # tulonsa on perusteltua laskea tuloverokertymaan mukaan. Keskipalkka
   # 50 000 e (sama oletus kaikille, myos epasuorille - yksinkertaistava
-  # oletus, ks. rak_keskipalkka), verotettava tulo = 91,8 % brutosta - 750 e
-  # = 45 150 e/tyontekija, vuoden 2026 valtion tuloveroasteikolla
-  # (40 100-52 100 e: 33,25 %, alaraja 7 063,55 e) 8 742,68 e + kunnallisvero
-  # 7,57 % x 45 150 e = 3 417,86 e, yhteensa 12 160,53 e/tyontekija (100 %
-  # Suomessa verotettuna), kerrottuna suomalaisten_osuus-skenaariolla.
-  # Rambollin alkuperainen 45 000 htv:n kokonaismaaraan perustunut luku oli
-  # virheellinen eri syysta (vaarasta tyollisyyspohjasta), ks. git-historia.
-  # [O, uudelleenlaskettu]
-  rak_tulovero_12       = c(89.82, 107.78, 125.74), # valtio + kunnat [O]
+  # oletus, ks. rak_keskipalkka). KORJATTU: aiempi kasin laskettu kaava
+  # (91,8 % brutosta - 750 e -> valtion asteikko + 7,57 % kunnallisvero =
+  # 12 160,53 e/tyontekija) ei sisaltanyt tyotulovahennysta (kollegan
+  # kommentti), mika yliarvioi veron n. 23 %. Korvattu Vero.fi:n julkaiseman
+  # 2026 ennakonpidatystaulukon efektiivisella verolla 50 000 e:n vuosipalkalle:
+  # 9 362 e/tyontekija (18,724 %, sisaltaa tyotulovahennyksen + kaikki muut
+  # vahennykset). VAILINAINEN ARVIO - odottaa tarkempaa efektiivista
+  # veroprosenttia kollegoilta; valtio/kunta-jako sailytetty vanhassa
+  # suhteessa (70,15 %/29,85 %) kunnes tarkempi jako saadaan.
+  # [O, uudelleenlaskettu, tyotulovahennys-korjaus]
+  rak_tulovero_12       = c(69.15, 82.98, 96.81), # valtio + kunnat [O]
   rak_tulovero_valtio   = c(0.7015, 0.7015, 0.7015), # valtion osuus tuloverosta [O]
   # Rakennusaikainen kiinteistövero = osuus käyttövaiheen vuosiverosta [M]
   rak_kiinteistovero_os = 0.5,
@@ -179,7 +181,12 @@ P <- list(
   # aliurakoitsijaketjun tyontekijat (2,2x suorien maara, sama Deloitte-
   # suhde kuin tyollisyydessa). Alkuperainen muistion luku (8,0/20,1/36,5,
   # vain suorat) kerrottu 2,2:lla samalla per-tyontekija-tuloverooletuksella.
-  # [M, laajennettu O]
+  # EI VIELA KORJATTU tyotulovahennys-puutteelle (ks. rak_tulovero_12:n
+  # kommentti) - tama perustuu muistion 60/70/80 t€:n palkkaskenaarioihin,
+  # eika 50 000 e:n efektiivinen veroprosentti (9 362 e) ole suoraan
+  # sovellettavissa eri palkkatasolle. Todennakoisesti samansuuntaisesti
+  # yliarvioitu kunnes vastaava efektiivinen veroprosentti saadaan myos
+  # tälle palkkahaarukalle. [M, laajennettu O]
   kaytto_tulovero_12    = c(17.6, 44.22, 80.3), # suorat + epäsuorat [M/O]
   kaytto_tulovero_valtio = c(5.9 / 8, 15.3 / 20.1, 28.2 / 36.5), # [M]
   # Kiinteistöjen verotusarvo per 12 mrd. € (M€) ja veroprosentti [M]

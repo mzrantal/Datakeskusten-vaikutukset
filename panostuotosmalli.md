@@ -88,7 +88,7 @@ merkitty alla:
 | Toimitusketjun (upstream-toimialojen, va1) arvonlisäysosuus tuotoksesta | 25-35 % (piste 30 %) | **[PT-oletus]** | Rakennusalan välituotteiden toimittajien (betoni, teräs, konevuokraus = matalampi VA-osuus; suunnittelu, logistiikka = korkeampi) arvioitu keskiarvo. Ei vahvistettu Suomen toimialakohtaisista taulukoista |
 | Toimintaylijäämän (voiton) osuus arvonlisäyksestä, rakentaminen | 27 % | **[PT-oletus]** | Käytetty yhteisöveron arviointiin (koskee koko arvonlisäystä, suora+epäsuora) |
 | Sähkötoimialan (D) suora työpanoskerroin | 300-600 htv / mrd. € tuotosta | **[PT-oletus]** | Pääomavaltainen toimiala; ei vahvistettu tarkkaa Suomen lukua |
-| Keskipalkka, tulovero/työntekijä | 50 000 €/v, 12 160,53 €/työntekijä | **[M/O]** peritty pääasiakirjan mallista (2026 veroasteikko, Tilastokeskuksen rakennusalan mediaaniin ja TES-korotuksiin päivitetty) | Käytetty sellaisenaan vertailukelpoisuuden vuoksi |
+| Keskipalkka, tulovero/työntekijä | 50 000 €/v, 9 362 €/työntekijä | **[M/O]** peritty pääasiakirjan mallista (Vero.fi:n 2026 efektiivinen veroprosentti 50 000 €:n palkalle, sisältää työtulövähennyksen) | Käytetty sellaisenaan vertailukelpoisuuden vuoksi |
 | Suomalaisten/kotimaisten työntekijöiden osuus | 60 % (keskim.) | **[M]** peritty pääasiakirjan mallista | - |
 | Kotimainen osuus investoinnista, tuontisisältö (d) | 2 500/12 000 ≈ 20,8 %; 20 % | **[M]** peritty pääasiakirjan mallista | Sama lähtökohta kuin pääasiakirjassa. d = 1 - 20 % = 80 % kotimaisten välituoteostojen osuudeksi - oletettu samaksi jokaisella toimitusketjun kierroksella (yksinkertaistus) |
 | ALV:n osuus palkkojen kulutuksesta, joka on ALV:llista | 70 % | **[PT-oletus]** | Karkea oletus: osa kulutuksesta on ALV-vapaata tai yritysten välistä, vähennyskelpoista. Ei ollut aiemmin tässä taulukossa, vaikka sitä käytettiin luvun 4 laskennassa |
@@ -133,9 +133,12 @@ toimitusketjun ensimmäisen kierroksen alihankkijat tuottavat arvonlisäystä,
 sen sijaan että luottaisi yhteen yleiseen kirjallisuuskertoimeen.)
 
 **Verotulot** (ei sisällä kiinteistöveroa):
-- Tulovero (koko Tyyppi I -työllisyydelle, 60 % kotimaisia, 12 160,53
-  €/työntekijä): **276-382 milj. €** (ei riipu arvonlisäyksestä, mutta
-  kasvoi keskipalkan 45 000 € -> 50 000 € -päivityksen myötä)
+- Tulovero (koko Tyyppi I -työllisyydelle, 60 % kotimaisia, 9 362
+  €/työntekijä - Vero.fi:n 2026 efektiivinen veroprosentti 50 000 €:n
+  palkalle, sisältää työtulövähennyksen): **212-294 milj. €** (ei riipu
+  arvonlisäyksestä; kasvoi aiemmin keskipalkan 45 000 € -> 50 000 €
+  -päivityksen myötä, pieneni sittemmin työtulövähennys-korjauksen
+  myötä, ks. datakeskus_vaikutukset.R)
 - Yhteisövero (27 % arvonlisäyksestä voittona, 18 % yhteisöverokanta
   verovuodesta 2027 alkaen, aiempi 20 % - eduskunta hyväksyi alennuksen
   6.11.2026 -, uudella arvonlisäysluvulla): 4 640×0,27×0,18 ... 5 210×0,27×0,18 =
@@ -144,7 +147,7 @@ sen sijaan että luottaisi yhteen yleiseen kirjallisuuskertoimeen.)
   (ei päivitetty - laskentakaavaa ei ole tässä muistiossa avattu riittävän
   tarkasti, jotta keskipalkan muutoksen vaikutuksen voisi laskea luotettavasti
   uudelleen; tarkista tämä rivi erikseen ennen kuin sitä käytetään)
-- **Yhteensä: n. 609-783 milj. €** (ilman ALV-rivin mahdollista päivitystä)
+- **Yhteensä: n. 545-695 milj. €** (ilman ALV-rivin mahdollista päivitystä)
 
 ### Vertailu pääasiakirjaan
 
@@ -153,15 +156,15 @@ sen sijaan että luottaisi yhteen yleiseen kirjallisuuskertoimeen.)
 | Työllisyys (kok.) | 40 600 htv | 37 800-52 300 htv |
 | joista kotimaisia/verotettavia | 18 400 (suorat) | 22 700-31 400 (60 % Tyyppi I:stä) |
 | Arvonlisäys/BKT-vaikutus | 6 211 milj. € (BKT, menoerittely) | 4 640-5 210 milj. € (arvonlisäys, tuotantolähestymistapa, välituotteiden arvonlisäys mukaan lukien - eri käsite, ks. luku 1) |
-| Verotulot (ilman kiinteistöveroa) | 479,9 milj. € | 609-783 milj. € |
+| Verotulot (ilman kiinteistöveroa) | 412 milj. € | 545-695 milj. € |
 
 **Havainto.** Kokonaistyöllisyysarvio on samaa suuruusluokkaa molemmilla
 menetelmillä - panos-tuotos-haarukka asettuu pääasiakirjan luvun (40 600)
 molemmin puolin. Pääasiakirja on sittemmin päivitetty laskemaan tuloveron
 koko työllisyyspohjalta (suorat + aliurakoitsijaketjun epäsuorat
 työntekijät) tämän muistion alkuperäisen havainnon pohjalta - ks. yllä oleva
-päivityshuomautus. Tämän jälkeen pääasiakirjan verotuloarvio (479,9 milj. €)
-jää hieman panos-tuotos-haarukan (609-783 milj. €) alapuolelle, eli
+päivityshuomautus. Tämän jälkeen pääasiakirjan verotuloarvio (412 milj. €)
+jää hieman panos-tuotos-haarukan (545-695 milj. €) alapuolelle, eli
 menetelmät tukevat nyt toisiaan huomattavasti paremmin kuin ennen
 päivitystä (jolloin pääasiakirjan luku oli vain 320 milj. €), vaikkakaan
 eivät enää osu yhtä tarkasti yksiin kuin ennen arvonlisäyksen
@@ -225,8 +228,8 @@ arvioon (378,1 milj. €/v) nähden.
   pääasiakirjan aiempi "vain suorat työntekijät" -rajaus tuloverossa saattoi
   aliarvioida todellista verokertymää, on johtanut pääasiakirjan ja teeman
   päivittämiseen - tulovero lasketaan nyt koko työllisyyspohjalta. Luvut
-  ovat tämän jälkeen huomattavasti lähempänä toisiaan (479,9 vs.
-  609-783 milj. €).
+  ovat tämän jälkeen huomattavasti lähempänä toisiaan (412 vs.
+  545-695 milj. €).
 - **Rakennusvaiheen arvonlisäys**: tämän, nyt välituotteiden arvonlisäyksen
   huomioivan laskelman (4 640-5 210 milj. €) jälkeenkin pääasiakirjan oma
   luku (6 211 milj. €) on selvästi korkeampi. Tämä viittaa siihen, että

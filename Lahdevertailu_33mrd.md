@@ -22,7 +22,7 @@ erikseen luvun 3 jälkeen, koska se ei tuota itsenäisiä kokonaislukuja.
 |---|---|---|---|---|---|
 | **Arvonlisäys** | 6,21 mrd. € (3,39–7,90) | 4,64–5,21 mrd. € (suora + välituotteiden epäsuora arvonlisäys, tuotantolähestymistapa) | n. 9,64 mrd. € (bruttoarvonlisäys) | n. 3,0–4,8 mrd. € (kotimainen arvonlisä/liikevaihto) | ei ilmoitettu |
 | **Työllisyys** | 40 623 htv (38 161–44 316) | 37 800–52 300 htv | 123 750 htv | ei ilmoitettu selvityksessä | 40 623 htv¹ |
-| **Verotulot** | 540 milj. € (388–725) | 609–783 milj. € | n. 4,69 mrd. € | n. 1,4 mrd. € | ei ilmoitettu |
+| **Verotulot** | 472 milj. € (335–638) | 545–695 milj. € | n. 4,69 mrd. € | n. 1,4 mrd. € | ei ilmoitettu |
 
 ¹ Googlen oma luku (1 231 htv/mrd. €, Googlen 9/2026 ilmoituksesta koko
 Suomi-ohjelmalle) on **sama luku, jota oma mallimme käyttää lähtöarvonaan** –
@@ -43,9 +43,9 @@ vaan osoittaa mistä oman mallin luku on peräisin.
   käyttöä) käyttää löyhempää arvonlisäyksen käsitettä kuin kansantalouden
   tilinpidon virallinen määritelmä. Verotulot-rivi **ei sisällä
   kiinteistöveroa** (panos-tuotos-malli ei pysty sitä johtamaan), kun taas
-  oman mallin 540 milj. €:n luku sisältää kiinteistöveron (n. 60 milj. €)
-  – ilman sitä oman mallin vastaava luku olisi n. 480 milj. €, joka jää
-  nyt hieman panos-tuotos-haarukan (609–783 milj. €) alapuolelle.
+  oman mallin 472 milj. €:n luku sisältää kiinteistöveron (n. 60 milj. €)
+  – ilman sitä oman mallin vastaava luku olisi n. 412 milj. €, joka jää
+  nyt hieman panos-tuotos-haarukan (545–695 milj. €) alapuolelle.
 - **Ramboll**: skaalattu pääasiakirjan "Vertailu Rambollin laskelmiin"
   -taulukon per-mrd.-€-suhdeluvuilla (työllisyys 3 750 htv/mrd. €,
   bruttoarvonlisäys 292 milj. €/mrd. €, verotulot 142 milj. €/mrd. €) × 33.
@@ -114,8 +114,8 @@ rakennuspalikoista.
   3 750 htv/mrd. €:n bruttoarvioista, joka on tässä projektissa jo aiemmin
   korvattu Googlen omaan ilmoitukseen perustuvalla, matalammalla luvulla.
 - **Rakennusvaiheen verotulot**: Ramboll (4,69 mrd. €) ja VTT (1,4 mrd. €)
-  ovat molemmat selvästi korkeampia kuin oma malli (540 milj. €) ja oma
-  panos-tuotos-selvitys (609–783 milj. €) – jälkimmäiset kaksi ovat
+  ovat molemmat selvästi korkeampia kuin oma malli (472 milj. €) ja oma
+  panos-tuotos-selvitys (545–695 milj. €) – jälkimmäiset kaksi ovat
   keskenään samaa suuruusluokkaa, mikä tukee niiden uskottavuutta suhteessa
   Rambollin/VTT:n korkeampiin, osin eri laskentaperustein tehtyihin arvioihin.
 - **Rakennusvaiheen arvonlisäys**: oma malli (6,21 mrd. €) on edelleen

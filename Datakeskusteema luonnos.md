@@ -23,7 +23,7 @@ Yhden miljardin euron datakeskusinvestointi (IT-laitteet mukaan lukien) vastaa k
 
 Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottuvat hankkeiden valmistumisvuosiin 2027–2028. Käyttövaiheen talousvaikutus on sen sijaan pysyvä ja jatkuu niin kauan kuin datakeskukset ovat toiminnassa, mutta vuositasolla se on selvästi pienempi kuin rakentamisen aikainen noste. Rakennusvaiheen päätyttyä sen taloutta kasvattava vaikutus hiipuu, ellei uusia datakeskuksia aleta rakentaa.
 
-**Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 540 miljoonaa euroa (vaihteluväli 388–725 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
+**Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 472 miljoonaa euroa (vaihteluväli 335–638 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
 
 **Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 6 000 henkilötyövuotta (vaihteluväli 2 800–9 900), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 750 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 377 miljoonaa euroa (vaihteluväli 243–560 milj. €), ja arvonlisäys kasvaisi noin 0,95 miljardilla eurolla vuodessa (vaihteluväli 0,59–1,39 mrd. €).
 
@@ -31,10 +31,10 @@ Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottu
 | --- | --- | --- |
 | Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,95 mrd. €/v (0,59–1,39) |
 | Työllisyys | noin 40 600 htv (38 200–44 300), josta suoria n. 18 400 | noin 6 000 htv/v (2 800–9 900), josta suoria n. 2 750 |
-| Verotulot yhteensä | noin 540 milj. € (388–725) | noin 377 milj. €/v (243–560) |
+| Verotulot yhteensä | noin 472 milj. € (335–638) | noin 377 milj. €/v (243–560) |
 | &nbsp;&nbsp;– Yhteisövero | noin 93 milj. € (58–135) | noin 9 milj. €/v (5–15) |
 | &nbsp;&nbsp;– Arvonlisävero (netto) | noin 91 milj. € (52–135) | noin 19 milj. €/v (8–33) |
-| &nbsp;&nbsp;– Tulovero¹ | noin 296 milj. € (232–377) | noin 122 milj. €/v (46–241) |
+| &nbsp;&nbsp;– Tulovero¹ | noin 228 milj. € (179–290) | noin 122 milj. €/v (46–241) |
 | &nbsp;&nbsp;– Kiinteistövero | noin 60 milj. € (47–78) | noin 60 milj. €/v (47–78) |
 | &nbsp;&nbsp;– Sähkövero | – | noin 167 milj. €/v (139–193) |
 
@@ -44,7 +44,7 @@ Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottu
 
 Datakeskukset lisäävät sekä sähkönkulutusta että kantaverkkoinvestointeja. Fingrid suunnittelee investoivansa kantaverkkoon noin 5,2 mrd. € vuoteen 2035 mennessä, mutta suunnitelma ei erittele investointeja asiakastyypeittäin. Pelkästään datakeskuksille esitetyt liityntäkyselyt ovat jo yli 50 GW:n suuruiset, mutta niistä arvioidaan realistisesti toteutuvan vain noin kymmenesosa, eli noin 5 GW:n lisäys kulutukseen. Kasvava kulutus edellyttää myös uutta, osin tuulivoimalla katettavaa tuotantokapasiteettia; nämä investoinnit jäävät kuitenkin teeman ulkopuolelle, koska niitä ei voi luotettavasti erottaa muusta tuulivoimarakentamisesta.
 
-Laskelma huomioi kerrannaisvaikutuksena vain palkoista syntyvän kulutuksen, ei laajempia toimittajaketjun vaikutuksia, joiden suuruudesta ei ole luotettavaa tietoa. Syrjäyttämistä voi syntyä työvoiman, sähköverkon kapasiteetin ja sähkön hinnan kautta. Rakennusalan heikko tilanne vähentää työvoiman syrjäytymisriskiä, mutta Etelä-Suomen liityntärajoitukset (poistuvat asteittain 2027–2029) rajoittavat samalla muita sähkön suurkuluttajia.
+Laskelma huomioi kerrannaisvaikutuksena vain palkoista syntyvän kulutuksen, ei laajempia toimittajaketjun vaikutuksia, joiden suuruudesta ei ole luotettavaa tietoa. Syrjäyttämistä voi syntyä työvoiman, sähköverkon kapasiteetin ja sähkön hinnan kautta. Rakennusalan heikko tilanne vähentää työvoiman syrjäytymisriskiä, mutta Etelä-Suomen liityntärajoitukset (poistuvat asteittain 2027–2029) rajoittavat samalla muita sähkön suurkuluttajia. Palkoista syntyvän kulutuksen oletetaan lisäksi olevan kokonaisuudessaan uutta taloudellista kasvua: laskelma ei erittele, tulevatko datakeskusten työntekijät työttömyydestä (jolloin oletus on perusteltu) vai siirtyvätkö he olemassa olevista työpaikoista (jolloin vain palkkaero, ei koko palkka, synnyttäisi aidosti uutta kulutusta). Jos merkittävä osa työntekijöistä siirtyy toisista työpaikoista, kulutusvaikutus on yliarvioitu.
 
 ## 4. Yhteenveto
 
@@ -118,7 +118,7 @@ Suurin yksittäinen epävarmuus koskee sitä, kuinka suuri osa ilmoitetuista han
 - Kiinteistövero = kiinteistovero_v = *k* × verotusarvo_12[s] × kiinteistoveropros[s]
 - Sähkövero = sahko_mwh × 22,66 €/MWh / 1 000 000
 
-**Tulovero, tarkempi laskentaperuste (molemmat vaiheet):** koko työllisyyspohjan - suorien JA epäsuorien, aliurakoitsijaketjun työntekijöiden - määrä × keskipalkka → verotettava tulo/työntekijä = 91,8 % × bruttopalkka − 750 € → valtion tulovero vuoden 2026 progressiivisella tuloveroasteikolla + kunnallisvero 7,57 % verotettavasta tulosta → kerrotaan Suomessa verotettujen osuudella (rakennusvaihe: suomalaisten_osuus 50/60/70 %, sovellettu myös epäsuoriin; käyttövaihe: ei erillistä oletusta, 100 %). Epäsuorille/aliurakoitsijaketjun työntekijöille käytetään samaa keskipalkka- ja Suomessa-verotettu-osuus-oletusta kuin suorille - yksinkertaistava oletus, ks. alaviite 1 edellä.
+**Tulovero, tarkempi laskentaperuste.** **Rakennusvaihe:** koko työllisyyspohjan - suorien JA epäsuorien, aliurakoitsijaketjun työntekijöiden - määrä × keskipalkka (50 000 €) × efektiivinen veroprosentti (18,724 %; Vero.fi:n 2026 ennakonpidätystaulukko 50 000 €:n vuosipalkalle, sisältää työtulövähennyksen ja muut vähennykset) → kerrotaan Suomessa verotettujen osuudella (suomalaisten_osuus 50/60/70 %, sovellettu myös epäsuoriin). Tämä korvaa aiemman käsin lasketun kaavan (91,8 % × bruttopalkka − 750 € → valtion tuloveroasteikko + 7,57 % kunnallisvero), joka ei sisältänyt työtulövähennystä ja yliarvioi veron n. 23 %; korjaus on väliaikainen, kunnes tarkempi efektiivinen veroprosentti saadaan, ja valtio/kunta-jako on toistaiseksi säilytetty vanhassa suhteessa (70,15 %/29,85 %). **Käyttövaihe:** perustuu edelleen suoraan alkuperäisen muistion omaan laskelmaan (500/1 000/1 500 suoraa+epäsuoraa työntekijää × 60/70/80 t€ palkka), jota ei ole vielä korjattu samalla tavalla - se on siis todennäköisesti samansuuntaisesti yliarvioitu, mutta vastaavaa efektiivistä veroprosenttia tälle eri palkkatasolle ei vielä ole käytettävissä. Epäsuorille/aliurakoitsijaketjun työntekijöille käytetään samaa keskipalkka- ja Suomessa-verotettu-osuus-oletusta kuin suorille - yksinkertaistava oletus, ks. alaviite 1 edellä.
 
 ## Liite: Kaavat sovellettuna tämän teeman lukuihin (33 mrd. €)
 
@@ -140,9 +140,9 @@ Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapai
 
 **Verotulot, rakennusvaihe**
 - Yhteisövero = 2,750 × 33,75 = 92,8 M€; ALV = 2,750 × 33 = 90,8 M€
-- Tulovero: koko työllisyyspohja 40 623 htv (suorat + epäsuorat) Suomessa verotettuja 60 % → 24 374 htv × 12 161 €/htv = 2,750 × 107,78 = **296,4 M€**
+- Tulovero: koko työllisyyspohja 40 623 htv (suorat + epäsuorat) Suomessa verotettuja 60 % → 24 374 htv × 9 362 €/htv (Vero.fi:n 2026 efektiivinen veroprosentti 50 000 €:lle, sisältää työtulövähennyksen) = 2,750 × 82,98 = **228,2 M€**
 - Kiinteistövero = 60,2 × 0,5 × 2 = 60,2 M€; Sähkövero = 0
-- **Yhteensä = 540,1 M€ ("≈ 540 milj. €")**
+- **Yhteensä = 471,9 M€ ("≈ 472 milj. €")**
 
 **Verotulot, käyttövaihe (vuodessa)**
 - Yhteisövero = 717,3 × 0,07 × 18 % = 9,0 M€; ALV = 2,750 × 7 = 19,2 M€; Tulovero: koko työllisyyspohja 6 050 htv/v (suorat + epäsuorat) → 2,750 × 44,22 = **121,6 M€/v**

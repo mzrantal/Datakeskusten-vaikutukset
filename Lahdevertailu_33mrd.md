@@ -65,9 +65,9 @@ vaan osoittaa mistä oman mallin luku on peräisin.
 
 | Mittari | Oma malli (teema) | Oma panos-tuotos-selvitys | Ramboll (alkuperäinen, skaalattu) | VTT (2026, skaalattu) | Google / toteutunut |
 |---|---|---|---|---|---|
-| **Arvonlisäys** | 0,95 mrd. €/v (0,59–1,39) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
+| **Arvonlisäys** | 0,93 mrd. €/v (0,58–1,39) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
 | **Työllisyys** | 6 050 htv/v (2 842–9 900) | 2 870–2 990 htv/v (vain sähkötoimialan epäsuora + suorat)² | 23 925 htv/v | ei ilmoitettu | 2 750 htv/v (suorat, Haminan toteutunut suhde) |
-| **Verotulot** | 378 milj. €/v (243–562) | ei laskettu erikseen² | n. 687 milj. €/v (epävarma, ks. huomautus) | n. 153 milj. €/v (vain sähkövero, johdettu VTT:n energialuvusta) | n. 22–38 milj. €/v (vain yhteisövero, Google Finlandin toteutunut, skaalattu) |
+| **Verotulot** | 375 milj. €/v (242–560) | ei laskettu erikseen² | n. 687 milj. €/v (epävarma, ks. huomautus) | n. 153 milj. €/v (vain sähkövero, johdettu VTT:n energialuvusta) | n. 22–38 milj. €/v (vain yhteisövero, Google Finlandin toteutunut, skaalattu) |
 
 ² Panos-tuotos-selvitys kattaa käyttövaiheessa vain sähkön toimitusketjun
 kautta syntyvän epäsuoran työllisyyden – ei koko Deloitte-kertoimen
@@ -127,8 +127,8 @@ rakennuspalikoista.
 - **Käyttövaiheen verotulot**: Google Finlandin toteutunut, empiirinen
   yhteisövero (skaalattuna 22–38 milj. €/v) on samaa suuruusluokkaa kuin
   pääasiakirjan oman illustratiivisen laskelman yhteisöveroarvio
-  (ks. "Yhteisöveron laskenta" -luku, 2,8–5,4 milj. €/v per 12 mrd. €, eli
-  n. 7,7–14,9 milj. €/v per 33 mrd. €) – samaa suuruusluokkaa, joskin
+  (ks. "Yhteisöveron laskenta" -luku, 2,1–4,9 milj. €/v per 12 mrd. €, eli
+  n. 5,8–13,5 milj. €/v per 33 mrd. €) – samaa suuruusluokkaa, joskin
   Google Finlandin toteutunut luku asettuu haarukan yläpäähän tai sen
   yläpuolelle.
 - Yleisesti: **Ramboll ja VTT antavat systemaattisesti korkeampia lukuja**

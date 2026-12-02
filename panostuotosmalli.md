@@ -217,7 +217,7 @@ Verotuloja ei lasketa tälle osiolle erikseen panos-tuotos-mallilla: koska
 kyse on vain osittaisesta (sähkötoimialan) kerrannaisvaikutuksesta eikä koko
 käyttövaiheen epäsuorasta vaikutuksesta, karkea verotulolaskelma antaisi
 harhaanjohtavan alhaisen luvun ilman todellista lisäarvoa pääasiakirjan omaan
-arvioon (378,1 milj. €/v) nähden.
+arvioon (374,5 milj. €/v) nähden.
 
 ## 6. Yhteenveto
 

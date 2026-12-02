@@ -166,8 +166,19 @@ P <- list(
   kayttoaste            = c(0.75, 0.85, 0.90),
   # Sähköenergia + kantaverkon siirtomaksu, € / MWh [M]
   sahkon_hinta          = c(50, 60, 70),
-  # Siirtohinnoittelun voittolisä kuluista [M]
-  voittolisa            = c(0.06, 0.07, 0.08),
+  # Siirtohinnoittelun voittolisä kuluista. Muistio: "tyypillisesti 5-8 %
+  # lisäkate kuluista" [M] - aiempi c(0.06,0.07,0.08) kaventi alarajan
+  # 5 %:sta 6 %:iin ilman perustetta (sama virhekuvio kuin muissakin
+  # korjatuissa parametreissa). KORJATTU: OECD:n siirtohinnoitteluohjeiden
+  # (BEPS 8-10, luku VII) "matalan lisäarvon konsernipalvelujen" yksinker-
+  # taistettu menettely hyvaksyy 5 %:n kate-%:n ilman eri vertailuanalyysia
+  # - tama on nimetty, yleisesti kaytetty turvasatama-arvo eika vain
+  # haarukan alapaa, joten Alhainen JA Keskim. asetettu molemmat 5 %:iin
+  # (skenaariot silti eroavat toisistaan muiden kayttovaiheen parametrien
+  # - sahkon hinta, kayttoaste, suorat htv - kautta). Korkea (8 %) sailytetty
+  # muistion omana ylarajana laajemmalle, turvasataman ulkopuoliselle
+  # kaytannolle. [O, uudelleenarvioitu OECD-lahteen perusteella]
+  voittolisa            = c(0.05, 0.05, 0.08),
   # Tuontisähkön osuus kulutetusta sähköstä [O]
   tuontisahko_osuus     = c(0.15, 0.10, 0.05),
 

@@ -92,11 +92,17 @@ P <- list(
 
   # --- Rakennusvaihe: verotulot (M€ per 12 mrd. €) --------------------------
   # Urakoitsijoiden/toimittajien yhteisövero: kotimaisen toimitusketjun
-  # laskutus (2 500 M€) x liikevoittomarginaali (5-12 %) x yhteisoveroaste
-  # (18 %, voimassa verovuodesta 2027 alkaen - laki hyvaksytty eduskunnassa
-  # 6.11.2026, alensi 20 %:sta). Alkuperaiset 20 %:n kannalla lasketut
-  # 25/42/60 skaalattu kertoimella 18/20 = 0,9. [M, 18 %:iin paivitetty]
-  rak_yhteisovero_12    = c(22.5, 37.8, 54),    # urakoitsijat, toimittajat
+  # laskutus (2 500 M€) x liikevoittomarginaali x yhteisoveroaste (18 %,
+  # voimassa verovuodesta 2027 alkaen - laki hyvaksytty eduskunnassa
+  # 6.11.2026, alensi 20 %:sta). Liikevoittomarginaali 5-10 % on alkuperaisen
+  # muistion oma oletus (lahteet/Datakeskusten_vaikutus_Suomen_talouteen.docx) -
+  # aiemmin tahan oli virheellisesti kirjattu 5-12 %, jolle ei ollut lahdetta.
+  # Keskimmainen skenaario = marginaalin aritmeettinen keskiarvo 7,5 % (oma,
+  # lapinakyva oletus; muistio ei anna erikseen keskiarvolukua). [M, korjattu
+  # 5-10 %:iin + 18 %:iin paivitetty]
+  #   125 = 2500*0,05; 187,5 = 2500*0,075; 250 = 2500*0,10 (liikevoitto M€)
+  #   22,5 = 125*0,18; 33,75 = 187,5*0,18; 45 = 250*0,18 (yhteisovero M€)
+  rak_yhteisovero_12    = c(22.5, 33.75, 45),    # urakoitsijat, toimittajat
   rak_alv_12            = c(20, 33, 45),    # nettona, työntekijöiden kulutus [M]
   # Tulovero koko rakennusvaiheen tyollisyydesta - suorat JA aliurakoitsija-
   # ketjun epasuorat tyontekijat (n. 14 772 htv per 12 mrd. e, 1231 htv/mrd. e

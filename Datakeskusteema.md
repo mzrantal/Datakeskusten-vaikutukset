@@ -16,7 +16,7 @@ Yhden miljardin euron datakeskusinvestointi (IT-laitteet mukaan lukien) vastaa k
 
 Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottuvat hankkeiden valmistumisvuosiin 2027–2028. Käyttövaiheen talousvaikutus on sen sijaan pysyvä ja jatkuu niin kauan kuin datakeskukset ovat toiminnassa, mutta vuositasolla se on selvästi pienempi kuin rakentamisen aikainen noste. Rakennusvaiheen päätyttyä sen taloutta kasvattava vaikutus hiipuu, ellei uusia datakeskuksia aleta rakentaa.
 
-**Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 551 miljoonaa euroa (vaihteluväli 388–752 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
+**Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 540 miljoonaa euroa (vaihteluväli 388–725 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
 
 **Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 6 000 henkilötyövuotta (vaihteluväli 2 800–9 900), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 750 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 377 miljoonaa euroa (vaihteluväli 243–560 milj. €), ja arvonlisäys kasvaisi noin 0,95 miljardilla eurolla vuodessa (vaihteluväli 0,59–1,39 mrd. €).
 
@@ -24,8 +24,8 @@ Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottu
 | --- | --- | --- |
 | Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,95 mrd. €/v (0,59–1,39) |
 | Työllisyys | noin 40 600 htv (38 200–44 300), josta suoria n. 18 400 | noin 6 000 htv/v (2 800–9 900), josta suoria n. 2 750 |
-| Verotulot yhteensä | noin 551 milj. € (388–752) | noin 377 milj. €/v (243–560) |
-| &nbsp;&nbsp;– Yhteisövero | noin 104 milj. € (58–162) | noin 9 milj. €/v (5–15) |
+| Verotulot yhteensä | noin 540 milj. € (388–725) | noin 377 milj. €/v (243–560) |
+| &nbsp;&nbsp;– Yhteisövero | noin 93 milj. € (58–135) | noin 9 milj. €/v (5–15) |
 | &nbsp;&nbsp;– Arvonlisävero (netto) | noin 91 milj. € (52–135) | noin 19 milj. €/v (8–33) |
 | &nbsp;&nbsp;– Tulovero¹ | noin 296 milj. € (232–377) | noin 122 milj. €/v (46–241) |
 | &nbsp;&nbsp;– Kiinteistövero | noin 60 milj. € (47–78) | noin 60 milj. €/v (47–78) |
@@ -128,10 +128,10 @@ Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapai
 - **BKT_kaytto = 767,5 + 317,6 − 44,2 − 95,3 = 945,6 M€/v ≈ 0,95 mrd. €/v**
 
 **Verotulot, rakennusvaihe**
-- Yhteisövero = 2,750 × 37,8 = 103,9 M€; ALV = 2,750 × 33 = 90,8 M€
+- Yhteisövero = 2,750 × 33,75 = 92,8 M€; ALV = 2,750 × 33 = 90,8 M€
 - Tulovero: koko työllisyyspohja 40 623 htv (suorat + epäsuorat) Suomessa verotettuja 60 % → 24 374 htv × 12 161 €/htv = 2,750 × 107,78 = **296,4 M€**
 - Kiinteistövero = 60,2 × 0,5 × 2 = 60,2 M€; Sähkövero = 0
-- **Yhteensä = 551,3 M€ ("≈ 551 milj. €")**
+- **Yhteensä = 540,1 M€ ("≈ 540 milj. €")**
 
 **Verotulot, käyttövaihe (vuodessa)**
 - Yhteisövero = 717,3 × 0,07 × 18 % = 9,0 M€; ALV = 2,750 × 7 = 19,2 M€; Tulovero: koko työllisyyspohja 6 050 htv/v (suorat + epäsuorat) → 2,750 × 44,22 = **121,6 M€/v**

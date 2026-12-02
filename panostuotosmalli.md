@@ -153,14 +153,14 @@ sen sijaan että luottaisi yhteen yleiseen kirjallisuuskertoimeen.)
 | Työllisyys (kok.) | 40 600 htv | 37 800-52 300 htv |
 | joista kotimaisia/verotettavia | 18 400 (suorat) | 22 700-31 400 (60 % Tyyppi I:stä) |
 | Arvonlisäys/BKT-vaikutus | 6 211 milj. € (BKT, menoerittely) | 4 640-5 210 milj. € (arvonlisäys, tuotantolähestymistapa, välituotteiden arvonlisäys mukaan lukien - eri käsite, ks. luku 1) |
-| Verotulot (ilman kiinteistöveroa) | 491,1 milj. € | 609-783 milj. € |
+| Verotulot (ilman kiinteistöveroa) | 479,9 milj. € | 609-783 milj. € |
 
 **Havainto.** Kokonaistyöllisyysarvio on samaa suuruusluokkaa molemmilla
 menetelmillä - panos-tuotos-haarukka asettuu pääasiakirjan luvun (40 600)
 molemmin puolin. Pääasiakirja on sittemmin päivitetty laskemaan tuloveron
 koko työllisyyspohjalta (suorat + aliurakoitsijaketjun epäsuorat
 työntekijät) tämän muistion alkuperäisen havainnon pohjalta - ks. yllä oleva
-päivityshuomautus. Tämän jälkeen pääasiakirjan verotuloarvio (491,1 milj. €)
+päivityshuomautus. Tämän jälkeen pääasiakirjan verotuloarvio (479,9 milj. €)
 jää hieman panos-tuotos-haarukan (609-783 milj. €) alapuolelle, eli
 menetelmät tukevat nyt toisiaan huomattavasti paremmin kuin ennen
 päivitystä (jolloin pääasiakirjan luku oli vain 320 milj. €), vaikkakaan
@@ -225,7 +225,7 @@ arvioon (378,1 milj. €/v) nähden.
   pääasiakirjan aiempi "vain suorat työntekijät" -rajaus tuloverossa saattoi
   aliarvioida todellista verokertymää, on johtanut pääasiakirjan ja teeman
   päivittämiseen - tulovero lasketaan nyt koko työllisyyspohjalta. Luvut
-  ovat tämän jälkeen huomattavasti lähempänä toisiaan (491,1 vs.
+  ovat tämän jälkeen huomattavasti lähempänä toisiaan (479,9 vs.
   609-783 milj. €).
 - **Rakennusvaiheen arvonlisäys**: tämän, nyt välituotteiden arvonlisäyksen
   huomioivan laskelman (4 640-5 210 milj. €) jälkeenkin pääasiakirjan oma

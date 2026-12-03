@@ -9,9 +9,12 @@ kayttovaihe_vuodessa;Yhteisövero;0.196
 kayttovaihe_vuodessa;Arvonlisävero (netto);0.583
 kayttovaihe_vuodessa;Kiinteistövero;1.823
 kayttovaihe_vuodessa;Sähkövero;5.062
-muutos_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 3,10 % (voimalaitosten yläraja);2.698
-muutos_kayttovaihe_vuodessa;Siirtohinnoittelu: poistot mukaan kustannuspohjaan¹;1.44
-muutos_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 2,00 % (yleinen yläraja);1.094
-muutos_kayttovaihe_vuodessa;Sähkövero +10 %;0.506
-muutos_kayttovaihe_vuodessa;Siirtohinnoittelun voittolisä 5 % → 8 %;0.117
-muutos_kayttovaihe_vuodessa;Riski: paluu sähköveroluokkaan II (0,5 €/MWh);-4.95
+muutos_suorat_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 3,10 % (voimalaitosten yläraja);2.698
+muutos_suorat_kayttovaihe_vuodessa;Siirtohinnoittelu: poistot mukaan kustannuspohjaan¹;1.44
+muutos_suorat_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 2,00 % (yleinen yläraja);1.094
+muutos_suorat_kayttovaihe_vuodessa;Sähkövero +10 %;0.506
+muutos_suorat_kayttovaihe_vuodessa;Siirtohinnoittelun voittolisä 5 % → 8 %;0.117
+muutos_suorat_kayttovaihe_vuodessa;Riski: paluu sähköveroluokkaan II (0,5 €/MWh);-4.95
+muutos_epasuorat_kayttovaihe_vuodessa;Paikalliset huolto- ja palvelu- hankinnat: kerroin 1,2 → 1,5;0.582
+muutos_epasuorat_kayttovaihe_vuodessa;Riski: tulovero korjataan työtulovähennyksellä (−23 %)²;-0.462
+muutos_epasuorat_kayttovaihe_vuodessa;Riski: puolet epäsuorista työn- tekijöistä siirtyy muista töistä³;-1.164

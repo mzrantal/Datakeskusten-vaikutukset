@@ -426,7 +426,10 @@ aja_laskelma <- function(inv, rakennusvuodet = P$rakennusvuodet, p = P) {
   for (tb in tt$taulukot) tulosta_taulukko(tb$otsikko, tb$rivit)
 
   cat("\nHUOMIOITA\n---------\n")
-  cat("- Sähkövero on käyttövaiheen suurin verotulo (n. 80 %). Jos datakeskukset\n")
+  cat("- Sähkövero on käyttövaiheen suurin yksittäinen verotulo alhaisessa ja\n")
+  cat("  keskimmäisessä skenaariossa (n. 35-57 % kaikista käyttövaiheen\n")
+  cat("  verotuloista), mutta korkeassa skenaariossa tulovero (koko\n")
+  cat("  työllisyyspohjalta) nousee sitä suuremmaksi. Jos datakeskukset\n")
   cat("  verotetaan alemmassa sähköveroluokassa, muuta parametria P$sahkovero.\n")
   cat("- ALV-palautukset (brutto n. 75 M€ / mrd. €) eivät ole valtion tappio, sillä ne\n")
   cat("  palauttavat jo tilitetyn veron; laskelmassa käytetään netto-ALV:tä.\n")

@@ -65,7 +65,7 @@ vaan osoittaa mistä oman mallin luku on peräisin.
 
 | Mittari | Oma malli (teema) | Oma panos-tuotos-selvitys | Ramboll (alkuperäinen, skaalattu) | VTT (2026, skaalattu) | Google / toteutunut |
 |---|---|---|---|---|---|
-| **Arvonlisäys** | 0,93 mrd. €/v (0,58–1,39) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
+| **Arvonlisäys** | 0,89 mrd. €/v (0,48–1,46) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
 | **Työllisyys** | 6 050 htv/v (2 842–9 900) | 2 870–2 990 htv/v (vain sähkötoimialan epäsuora + suorat)² | 23 925 htv/v | ei ilmoitettu | 2 750 htv/v (suorat, Haminan toteutunut suhde) |
 | **Verotulot** | 375 milj. €/v (242–560) | ei laskettu erikseen² | n. 687 milj. €/v (epävarma, ks. huomautus) | n. 153 milj. €/v (vain sähkövero, johdettu VTT:n energialuvusta) | n. 22–38 milj. €/v (vain yhteisövero, Google Finlandin toteutunut, skaalattu) |
 

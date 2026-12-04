@@ -18,11 +18,11 @@ Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottu
 
 **Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 472 miljoonaa euroa (vaihteluväli 335–638 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
 
-**Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 6 000 henkilötyövuotta (vaihteluväli 2 800–9 900), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 750 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 375 miljoonaa euroa (vaihteluväli 242–560 milj. €), ja arvonlisäys kasvaisi noin 0,93 miljardilla eurolla vuodessa (vaihteluväli 0,58–1,39 mrd. €).
+**Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 6 000 henkilötyövuotta (vaihteluväli 2 800–9 900), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 750 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 375 miljoonaa euroa (vaihteluväli 242–560 milj. €), ja arvonlisäys kasvaisi noin 0,89 miljardilla eurolla vuodessa (vaihteluväli 0,48–1,46 mrd. €).
 
 | Netto | Rakennusvaihe 2027–2028 (kumulatiivinen) | Käyttövaihe (vuosittain) |
 | --- | --- | --- |
-| Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,93 mrd. €/v (0,58–1,39) |
+| Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,89 mrd. €/v (0,48–1,46) |
 | Työllisyys | noin 40 600 htv (38 200–44 300), josta suoria n. 18 400 | noin 6 000 htv/v (2 800–9 900), josta suoria n. 2 750 |
 | Verotulot yhteensä | noin 472 milj. € (335–638) | noin 375 milj. €/v (242–560) |
 | &nbsp;&nbsp;– Yhteisövero | noin 93 milj. € (58–135) | noin 6 milj. €/v (4–15) |
@@ -111,6 +111,8 @@ Suurin yksittäinen epävarmuus koskee sitä, kuinka suuri osa ilmoitetuista han
 
 **Voittolisä, tarkempi perustelu.** Alkuperäinen muistio antoi haarukaksi "tyypillisesti 5–8 % lisäkate kuluista", mutta malli käytti aiemmin virheellisesti kavennettua 6–8 %:n haarukkaa (sama virhekuvio kuin muissakin tässä korjatuissa parametreissa). OECD:n siirtohinnoitteluohjeiden (BEPS 8-10, luku VII) matalan lisäarvon konsernipalveluille tarkoitettu yksinkertaistettu menettely hyväksyy 5 %:n katteen ilman erillistä vertailuanalyysiä - tämä on nimetty, yleisesti käytetty turvasatama-arvo, ei vain haarukan alapää. Sekä Alhainen että Keskim. on siksi asetettu 5 %:iin (skenaariot eroavat silti toisistaan muiden käyttövaiheen parametrien kautta), ja Korkea (8 %) on säilytetty muistion omana ylärajana laajemmalle, turvasataman ulkopuoliselle käytännölle.
 
+**Käyttövaiheen palkkasumma, tarkempi perustelu.** C_kaytto-kaavan palkkasumma (kaytto_palkat_suorat_12/epasuor_12) oli virheellisesti peritty muistion Ramboll/FDCA-taulukosta ("Käyttö, suorat: yli 1 200 henkeä (2030), ~72–96 milj. €"), joka käyttää eri henkilöstöoletusta kuin mallin oma kaytto_suorat_12 (500/1 000/1 500 henkeä) - osamääränä tämä olisi antanut epäjohdonmukaisen, skenaarion kasvaessa laskevan per-työntekijä-palkan (144/84/64 t€). Korjattu muistion toisella, samaa henkilöstölukua käyttävällä taulukolla ("Tulovero, Käyttövaihe": 500×60 t€ / 1 000×70 t€ / 1 500×80 t€), joka on jo mallin kaytto_suorat_12:n ja kaytto_tulovero_12:n lähde: 30/70/120 milj. € (aiempi 72/84/96).
+
 ## Liite: Kaavat sovellettuna tämän teeman lukuihin (33 mrd. €)
 
 Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapainotetulla investoinnilla (33 mrd. €, *k* = *inv* / 12 = 2,750), jotta jokainen tekstissä esiintyvä luku on jäljitettävissä.
@@ -126,8 +128,8 @@ Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapai
 - **BKT_rak = 33 000 + 1 015,6 − 27 500,0 − 304,7 = 6 210,9 M€ ≈ 6,2 mrd. €**
 - mw = 33 × 30 = 990 MW; sahko_mwh = 990 × 0,85 × 8 760 h = 7,37 TWh; sahkokulut = 7,37 TWh × 60 €/MWh = 442,3 M€
 - henkilosto = 2 750 × 100 000 € / 1 000 000 = 275,0 M€; opex = 442,3 + 275,0 = 717,3 M€; X = 717,3 × 1,05 = 753,2 M€
-- M_sahko = 442,3 × 10 % = 44,2 M€; C_kaytto = 2,750 × (84 + 100,8) × 62,5 % = 317,6 M€; M_C_kaytto = 317,6 × 30 % = 95,3 M€
-- **BKT_kaytto = 753,2 + 317,6 − 44,2 − 95,3 = 931,3 M€/v ≈ 0,93 mrd. €/v**
+- M_sahko = 442,3 × 10 % = 44,2 M€; C_kaytto = 2,750 × (70 + 84) × 62,5 % = 264,7 M€; M_C_kaytto = 264,7 × 30 % = 79,4 M€
+- **BKT_kaytto = 753,2 + 264,7 − 44,2 − 79,4 = 894,3 M€/v ≈ 0,89 mrd. €/v**
 
 **Verotulot, rakennusvaihe**
 - Yhteisövero = 2,750 × 33,75 = 92,8 M€; ALV = 2,750 × 33 = 90,8 M€

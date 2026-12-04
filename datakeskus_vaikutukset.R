@@ -141,12 +141,21 @@ P <- list(
   kaytto_htv_per_mrd    = c(500, 1000, 1500) / 12 * 2.2,
   # Henkilöstö- ja ylläpitokulu, € / htv (1 000 htv = 100 M€) [M]
   henkilostokulu_htv    = c(100000, 100000, 100000),
-  # Palkkasummat käyttövaiheessa, M€ / v per 12 mrd. € [M, suora osuus]
-  kaytto_palkat_suorat_12   = c(72, 84, 96),
+  # Palkkasummat käyttövaiheessa, M€ / v per 12 mrd. €. KORJATTU: aiempi
+  # c(72,84,96) oli peritty muistion Ramboll/FDCA-taulukosta ("Käyttö,
+  # suorat: yli 1200 henkeä (2030), ~72-96 milj. €"), joka käyttää ERI
+  # henkilöstöoletusta kuin mallin oma kaytto_suorat_12 (500/1000/1500) -
+  # jaettuna mallin omalla henkilöstöluvulla implisiittinen palkka olisi
+  # ollut epäjohdonmukainen (144/84/64 t€, laskeva skenaarion kasvaessa).
+  # Korvattu muistion TOISELLA, samaa henkilöstölukua käyttävällä
+  # taulukolla ("Tulovero, Käyttövaihe": 500x60 t€/1000x70 t€/1500x80 t€),
+  # joka on jo mallin kaytto_suorat_12:n ja kaytto_tulovero_12:n lähde.
+  # 30 = 500x60 000; 70 = 1000x70 000; 120 = 1500x80 000 [M, korjattu
+  # kaytto_suorat_12:n kanssa johdonmukaiseksi]
+  kaytto_palkat_suorat_12   = c(30, 70, 120),
   # Epäsuora palkkasumma = suora x 1,2 (sama Deloitte-pohjainen kerroin kuin
-  # yllä, ks. kaytto_htv_per_mrd). Korvaa muistion alkuperäisen n. 5-6x
-  # -kertoimen (405, 450, 495). [O, uudelleenarvioitu]
-  kaytto_palkat_epasuor_12  = c(72, 84, 96) * 1.2,
+  # yllä, ks. kaytto_htv_per_mrd). [O, uudelleenarvioitu]
+  kaytto_palkat_epasuor_12  = c(30, 70, 120) * 1.2,
 
   # --- Käyttövaihe: sähkö ja liiketoiminta ----------------------------------
   # Sähköteho MW / mrd. € koko investoinnista (IT-laitteet mukaan lukien).

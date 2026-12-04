@@ -9,6 +9,26 @@ kayttovaihe_vuodessa;Yhteisövero;0.196
 kayttovaihe_vuodessa;Arvonlisävero (netto);0.583
 kayttovaihe_vuodessa;Kiinteistövero;1.823
 kayttovaihe_vuodessa;Sähkövero;5.062
+rakennusvaihe_suorat;Tulovero;3.143
+rakennusvaihe_suorat;Yhteisövero;2.812
+rakennusvaihe_suorat;Arvonlisävero (netto);0.0
+rakennusvaihe_suorat;Kiinteistövero;1.823
+rakennusvaihe_suorat;Sähkövero;0.0
+rakennusvaihe_epasuorat;Tulovero;3.772
+rakennusvaihe_epasuorat;Yhteisövero;0.0
+rakennusvaihe_epasuorat;Arvonlisävero (netto);2.75
+rakennusvaihe_epasuorat;Kiinteistövero;0.0
+rakennusvaihe_epasuorat;Sähkövero;0.0
+kayttovaihe_suorat_vuodessa;Tulovero;1.675
+kayttovaihe_suorat_vuodessa;Yhteisövero;0.196
+kayttovaihe_suorat_vuodessa;Arvonlisävero (netto);0.0
+kayttovaihe_suorat_vuodessa;Kiinteistövero;1.823
+kayttovaihe_suorat_vuodessa;Sähkövero;5.062
+kayttovaihe_epasuorat_vuodessa;Tulovero;2.01
+kayttovaihe_epasuorat_vuodessa;Yhteisövero;0.0
+kayttovaihe_epasuorat_vuodessa;Arvonlisävero (netto);0.583
+kayttovaihe_epasuorat_vuodessa;Kiinteistövero;0.0
+kayttovaihe_epasuorat_vuodessa;Sähkövero;0.0
 muutos_suorat_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 3,10 % (voimalaitosten yläraja);2.698
 muutos_suorat_kayttovaihe_vuodessa;Siirtohinnoittelu: poistot mukaan kustannuspohjaan¹;1.44
 muutos_suorat_kayttovaihe_vuodessa;Kiinteistövero 1,25 % → 2,00 % (yleinen yläraja);1.094

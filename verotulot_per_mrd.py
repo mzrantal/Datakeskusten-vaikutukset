@@ -189,6 +189,57 @@ print("suora_k", round(suora_k, 2), "epas_k", round(epas_k, 2))
 for n, v in muutokset_epas:
     print(n.replace("\n", " "), round(v, 2))
 
+# ---- Kuviot 1a/1b: verotulot vaiheittain eroteltuna suoriin ja epäsuoriin -----------
+tv_suora_r = rak["Tulovero"] / 2.2
+rak_suora = {"Tulovero": tv_suora_r, "Yhteisövero": rak["Yhteisövero"], "Arvonlisävero (netto)": 0.0,
+             "Kiinteistövero": rak["Kiinteistövero"], "Sähkövero": 0.0}
+rak_epas = {"Tulovero": rak["Tulovero"] - tv_suora_r, "Yhteisövero": 0.0,
+            "Arvonlisävero (netto)": rak["Arvonlisävero (netto)"], "Kiinteistövero": 0.0, "Sähkövero": 0.0}
+kaytto_suora = {"Tulovero": tv_suora_k, "Yhteisövero": kaytto["Yhteisövero"], "Arvonlisävero (netto)": 0.0,
+                "Kiinteistövero": kaytto["Kiinteistövero"], "Sähkövero": kaytto["Sähkövero"]}
+kaytto_epas = {"Tulovero": tv_epas_k, "Yhteisövero": 0.0,
+               "Arvonlisävero (netto)": kaytto["Arvonlisävero (netto)"], "Kiinteistövero": 0.0, "Sähkövero": 0.0}
+
+
+def pinottu(r, kk, nimi, title, subtitle, alaviite, ymax=10, bottom=0.25):
+    fig, ax = plt.subplots(figsize=(W, H), dpi=DPI)
+    fig.subplots_adjust(left=0.08, right=0.98, top=0.80, bottom=bottom)
+    pohja = [0.0, 0.0]
+    nakyvat = [l for l in lajit if r[l] > 0 or kk[l] > 0]
+    for laji in nakyvat:
+        i = lajit.index(laji)  # sama väri verolajille kaikissa kuvissa
+        arvot = [r[laji], kk[laji]]
+        ax.bar(xlab, arvot, bottom=pohja, width=0.5, color=PAL[i], edgecolor="white",
+               linewidth=1.2, label=laji)
+        for j, v in enumerate(arvot):
+            if v >= 0.6:
+                ax.text(j, pohja[j] + v / 2, fi(v), ha="center", va="center",
+                        color="white" if PAL[i] != "#9DA8A6" else "black", fontsize=12)
+        pohja = [pohja[0] + arvot[0], pohja[1] + arvot[1]]
+    for j, t in enumerate(pohja):
+        ax.text(j, t + 0.2, f"Yhteensä {fi(t)}", ha="center", va="bottom", fontweight="bold")
+    ax.set_ylim(0, ymax)
+    ax.yaxis.grid(True, color="#F3F3F1", linewidth=0.5)
+    ax.set_axisbelow(True)
+    for sp in ["top", "right", "left"]:
+        ax.spines[sp].set_visible(False)
+    ax.spines["bottom"].set_linewidth(0.5)
+    ax.tick_params(length=0)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=len(nakyvat), frameon=False, fontsize=12)
+    kehys(fig, title, subtitle, alaviite + lahde)
+    tallenna(fig, nimi)
+
+
+pinottu(rak_suora, kaytto_suora, "verotulot_per_mrd_suorat",
+        "Suorat verotulot datakeskusinvestoinnista",
+        "Milj. € jokaista investoitua miljardia euroa kohden",
+        "Suorat: datakeskuksen ja urakoitsijoiden verot sekä suorien työntekijöiden tulovero.\n")
+pinottu(rak_epas, kaytto_epas, "verotulot_per_mrd_epasuorat",
+        "Epäsuorat ja kerrannaisverotulot datakeskusinvestoinnista",
+        "Milj. € jokaista investoitua miljardia euroa kohden",
+        "Epäsuorat: alihankintaketjun ja kulutuksen kautta syntyneiden työpaikkojen tulovero sekä "
+        "palkkojen kulutuksen ALV.\nSyrjäytymistä ei ole vähennetty.\n", bottom=0.29)
+
 # ---- Data CSV -----------------------------------------------------------------------
 with open("verotulot_per_mrd.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, delimiter=";")
@@ -197,6 +248,10 @@ with open("verotulot_per_mrd.csv", "w", newline="", encoding="utf-8") as f:
         w.writerow(["rakennusvaihe_yhteensa", l, round(rak[l], 3)])
     for l in lajit:
         w.writerow(["kayttovaihe_vuodessa", l, round(kaytto[l], 3)])
+    for osa, d in [("rakennusvaihe_suorat", rak_suora), ("rakennusvaihe_epasuorat", rak_epas),
+                   ("kayttovaihe_suorat_vuodessa", kaytto_suora), ("kayttovaihe_epasuorat_vuodessa", kaytto_epas)]:
+        for l in lajit:
+            w.writerow([osa, l, round(d[l], 3)])
     for n, v in muutokset:
         w.writerow(["muutos_suorat_kayttovaihe_vuodessa", n.replace("\n", " "), round(v, 3)])
     for n, v in muutokset_epas:

@@ -192,15 +192,16 @@ korjaus). Tätä käsitellään tässä lopputuotekysyntänä sähkötoimialalle
 (TOL D).
 
 **Työllisyys.** Datakeskuksen oma suora henkilöstö (sama kuin
-pääasiakirjassa, ei I-O-johdettu): 2 750 htv/v. Epäsuora työllisyys
+pääasiakirjassa, ei I-O-johdettu): 2 000 htv/v (päivitetty oletus, aiempi
+2 750 - ks. pääasiakirjan "Käyttövaihe"-kappale). Epäsuora työllisyys
 sähköntuotannon/-jakelun toimitusketjussa (kerroin 300-600 htv/mrd. €):
-**119-239 htv/v**. **Yhteensä: n. 2 870-2 990 htv/v.**
+**119-239 htv/v**. **Yhteensä: n. 2 119-2 239 htv/v.**
 
 ### Vertailu pääasiakirjaan
 
 | | Pääasiakirjan malli | Panos-tuotos-vaihtoehto |
 |---|---|---|
-| Työllisyys (kok.) | 6 050 htv/v (suorat 2 750 + epäsuora+indusoitu 3 300, Deloitte-kerroin 1,2×) | 2 870-2 990 htv/v (suorat 2 750 + vain sähkötoimialan epäsuora työllisyys) |
+| Työllisyys (kok.) | 4 400 htv/v (suorat 2 000 + epäsuora+indusoitu 2 400, Deloitte-kerroin 1,2×) | 2 119-2 239 htv/v (suorat 2 000 + vain sähkötoimialan epäsuora työllisyys) |
 
 **Havainto.** Panos-tuotos-haarukka jää selvästi pääasiakirjan lukua
 matalammaksi, mutta tämä **ei tarkoita, että pääasiakirjan luku olisi

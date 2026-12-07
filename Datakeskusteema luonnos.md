@@ -25,16 +25,16 @@ Datakeskusten rakennusvaiheen talousvaikutukset ovat kertaluonteisia ja painottu
 
 **Rakennusvaihe.** 33 miljardin euron datakeskusinvestointien työllisyysvaikutus koko rakennusajalta on yhteensä noin 40 600 henkilötyövuotta (vaihteluväli 38 200–44 300), joista suoria rakennus- ja asennustyöpaikkoja on noin 18 400. Verotuloja (yhteisö-, arvonlisä-, tulo- ja kiinteistövero yhteensä) kertyy rakennusajalta noin 472 miljoonaa euroa (vaihteluväli 335–638 milj. €), ja arvonlisäys eli BKT-vaikutus on noin 6,2 miljardia euroa (vaihteluväli 3,4–7,9 mrd. €).
 
-**Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 6 000 henkilötyövuotta (vaihteluväli 2 800–9 900), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 750 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 375 miljoonaa euroa (vaihteluväli 242–560 milj. €), ja arvonlisäys kasvaisi noin 0,89 miljardilla eurolla vuodessa (vaihteluväli 0,48–1,46 mrd. €).
+**Käyttövaihe.** Datakeskukset työllistävät suoraan vain vähän henkilöstöä (aineiston mediaani on 0,76 pysyvää työpaikkaa megawattia kohti), ja suurin osa käyttökustannuksista muodostuu sähköstä. Valmiina ollessaan 33 miljardin euron investoinnit toisivat vuosittain toistuvan työllisyyslisäyksen, yhteensä noin 4 400 henkilötyövuotta (vaihteluväli 2 067–7 200), josta datakeskusten omaa suoraa ylläpito- ja käyttöhenkilöstöä on noin 2 000 henkilötyövuotta. Verotuloja (samat erät kuin rakennusvaiheessa sekä lisäksi sähkövero) kertyisi vuosittain noin 341 miljoonaa euroa (vaihteluväli 229–492 milj. €), ja arvonlisäys kasvaisi noin 0,76 miljardilla eurolla vuodessa (vaihteluväli 0,43–1,23 mrd. €).
 
 | Netto | Rakennusvaihe 2027–2028 (kumulatiivinen) | Käyttövaihe (vuosittain) |
 | --- | --- | --- |
-| Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,89 mrd. €/v (0,48–1,46) |
-| Työllisyys | noin 40 600 htv (38 200–44 300), josta suoria n. 18 400 | noin 6 000 htv/v (2 800–9 900), josta suoria n. 2 750 |
-| Verotulot yhteensä | noin 472 milj. € (335–638) | noin 375 milj. €/v (242–560) |
-| &nbsp;&nbsp;– Yhteisövero | noin 93 milj. € (58–135) | noin 6 milj. €/v (4–15) |
+| Arvonlisäys (BKT-vaikutus) | noin 6,2 mrd. € (3,4–7,9) | noin 0,76 mrd. €/v (0,43–1,23) |
+| Työllisyys | noin 40 600 htv (38 200–44 300), josta suoria n. 18 400 | noin 4 400 htv/v (2 067–7 200), josta suoria n. 2 000 |
+| Verotulot yhteensä | noin 472 milj. € (335–638) | noin 341 milj. €/v (229–492) |
+| &nbsp;&nbsp;– Yhteisövero | noin 93 milj. € (58–135) | noin 6 milj. €/v (4–13) |
 | &nbsp;&nbsp;– Arvonlisävero (netto) | noin 91 milj. € (52–135) | noin 19 milj. €/v (8–33) |
-| &nbsp;&nbsp;– Tulovero¹ | noin 228 milj. € (179–290) | noin 122 milj. €/v (46–241) |
+| &nbsp;&nbsp;– Tulovero¹ | noin 228 milj. € (179–290) | noin 88 milj. €/v (33–175) |
 | &nbsp;&nbsp;– Kiinteistövero | noin 60 milj. € (47–78) | noin 60 milj. €/v (47–78) |
 | &nbsp;&nbsp;– Sähkövero | – | noin 167 milj. €/v (139–193) |
 
@@ -74,7 +74,7 @@ Suurin yksittäinen epävarmuus koskee sitä, kuinka suuri osa ilmoitetuista han
 - **Rakennusvaihe, suora+epäsuora+indusoitu yhteensä:** rak_htv = *inv* × 1 231 htv/mrd. € (Googlen oma ilmoitus, sama kaikissa skenaarioissa)
   - *josta suoria:* rak_htv × 1 / 2,2 (Googlen Deloitte-selvityksen Hamina-suhde: epäsuora+indusoitu = 1,2 × suora)
 - **Käyttövaihe, suora+epäsuora+indusoitu, vuodessa:** kaytto_htv = *inv* × kaytto_htv_per_mrd[s], jossa kaytto_htv_per_mrd = (kaytto_suorat_12[s] / 12) × 2,2
-  - *josta suoria (vuodessa):* suorat_htv = *k* × kaytto_suorat_12[s] (500 / 1 000 / 1 500 per 12 mrd. €)
+  - *josta suoria (vuodessa):* suorat_htv = *k* × kaytto_suorat_12[s] (364 / 727 / 1 091 per 12 mrd. €, päivitetty niin että 33 mrd. €:n keskimmäinen skenaario antaa 2 000 suoraa htv/v; ks. alla "Käyttövaiheen suora työllisyys, tarkempi perustelu")
 
 ### Arvonlisäys (BKT-vaikutus)
 
@@ -124,13 +124,15 @@ Suurin yksittäinen epävarmuus koskee sitä, kuinka suuri osa ilmoitetuista han
 
 **Käyttövaiheen palkkasumma, tarkempi perustelu.** C_kaytto-kaavan palkkasumma (kaytto_palkat_suorat_12/epasuor_12) oli virheellisesti peritty muistion Ramboll/FDCA-taulukosta ("Käyttö, suorat: yli 1 200 henkeä (2030), ~72–96 milj. €"), joka käyttää eri henkilöstöoletusta kuin mallin oma kaytto_suorat_12 (500/1 000/1 500 henkeä) - osamääränä tämä olisi antanut epäjohdonmukaisen, skenaarion kasvaessa laskevan per-työntekijä-palkan (144/84/64 t€). Korjattu muistion toisella, samaa henkilöstölukua käyttävällä taulukolla ("Tulovero, Käyttövaihe": 500×60 t€ / 1 000×70 t€ / 1 500×80 t€), joka on jo mallin kaytto_suorat_12:n ja kaytto_tulovero_12:n lähde: 30/70/120 milj. € (aiempi 72/84/96).
 
+**Käyttövaiheen suora työllisyys, tarkempi perustelu.** Kaytto_suorat_12, kaytto_htv_per_mrd, kaytto_palkat_suorat_12/epasuor_12 ja kaytto_tulovero_12 on kaikki skaalattu kertoimella 2 000/2 750 ≈ 0,7273, jotta 33 mrd. €:n keskimmäisen skenaarion suora käyttövaiheen työllisyys asettuu 2 000 henkilötyövuoteen/v (aiempi 2 750) - sama arvio, jolla riippumaton arvioija piti aiempaa lukua liian korkeana suhteessa sähkötehoon (990 MW). Kaikki kolme skenaariota (alhainen/keskim/korkea) on skaalattu samalla kertoimella, jolloin niiden keskinäinen 1:2:3-suhde ja kokonaistyöllisyyden 2,2× suora -suhde säilyvät ennallaan: 30/70/120 milj. € → 22/51/87 milj. € (kaytto_palkat_suorat_12) ja 17,6/44,22/80,3 → 12,8/32,16/58,4 milj. €/12 mrd. € (kaytto_tulovero_12). Per-työntekijä-oletukset (henkilöstökulu 100 000 €/htv, palkka 60/70/80 t€, veroaste) eivät muutu.
+
 ## Liite: Kaavat sovellettuna tämän teeman lukuihin (33 mrd. €)
 
 Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapainotetulla investoinnilla (33 mrd. €, *k* = *inv* / 12 = 2,750), jotta jokainen tekstissä esiintyvä luku on jäljitettävissä.
 
 **Työllisyys**
 - rak_htv = 33 × 1 231 = 40 623 htv → suorat = 40 623 × 1/2,2 = **18 465 htv** ("≈ 18 400")
-- kaytto_htv = 33 × 183,33 = **6 050 htv/v** → suorat_htv = 2,750 × 1 000 = **2 750 htv/v**
+- kaytto_htv = 33 × 133,33 = **4 400 htv/v** → suorat_htv = 2,750 × 727,27 = **2 000 htv/v**
 
 **Arvonlisäys**
 - I = 33 × 1 000 = 33 000 M€; kotim = 33 000 × 20,83 % = 6 875,0 M€; M_inv = (33 000 − 6 875,0) + 6 875,0 × 20 % = 27 500,0 M€
@@ -138,9 +140,9 @@ Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapai
 - C_rak = 2 031,2 × 62,5 % × 0,80 = 1 015,6 M€; M_C_rak = 1 015,6 × 30 % = 304,7 M€
 - **BKT_rak = 33 000 + 1 015,6 − 27 500,0 − 304,7 = 6 210,9 M€ ≈ 6,2 mrd. €**
 - mw = 33 × 30 = 990 MW; sahko_mwh = 990 × 0,85 × 8 760 h = 7,37 TWh; sahkokulut = 7,37 TWh × 60 €/MWh = 442,3 M€
-- henkilosto = 2 750 × 100 000 € / 1 000 000 = 275,0 M€; opex = 442,3 + 275,0 = 717,3 M€; X = 717,3 × 1,05 = 753,2 M€
-- M_sahko = 442,3 × 10 % = 44,2 M€; C_kaytto = 2,750 × (70 + 84) × 62,5 % = 264,7 M€; M_C_kaytto = 264,7 × 30 % = 79,4 M€
-- **BKT_kaytto = 753,2 + 264,7 − 44,2 − 79,4 = 894,3 M€/v ≈ 0,89 mrd. €/v**
+- henkilosto = 2 000 × 100 000 € / 1 000 000 = 200,0 M€; opex = 442,3 + 200,0 = 642,3 M€; X = 642,3 × 1,05 = 674,4 M€
+- M_sahko = 442,3 × 10 % = 44,2 M€; C_kaytto = 2,750 × (50,91 + 61,09) × 62,5 % = 192,5 M€; M_C_kaytto = 192,5 × 30 % = 57,8 M€
+- **BKT_kaytto = 674,4 + 192,5 − 44,2 − 57,8 = 764,9 M€/v ≈ 0,76 mrd. €/v**
 
 **Verotulot, rakennusvaihe**
 - Yhteisövero = 2,750 × 33,75 = 92,8 M€; ALV = 2,750 × 33 = 90,8 M€
@@ -149,6 +151,6 @@ Alla samat kaavat auki laskettuina tämän teeman keskimmäisellä, toteutumapai
 - **Yhteensä = 471,9 M€ ("≈ 472 milj. €")**
 
 **Verotulot, käyttövaihe (vuodessa)**
-- Yhteisövero = 717,3 × 0,05 × 18 % = 6,5 M€; ALV = 2,750 × 7 = 19,2 M€; Tulovero: koko työllisyyspohja 6 050 htv/v (suorat + epäsuorat) → 2,750 × 44,22 = **121,6 M€/v**
+- Yhteisövero = 642,3 × 0,05 × 18 % = 5,8 M€; ALV = 2,750 × 7 = 19,2 M€; Tulovero: koko työllisyyspohja 4 400 htv/v (suorat + epäsuorat) → 2,750 × 32,16 = **88,4 M€/v**
 - Kiinteistövero = 2,750 × 1 750 × 1,25 % = 60,2 M€; Sähkövero = 7,37 TWh × 22,66 €/MWh = 167,0 M€
-- **Yhteensä = 374,5 M€/v ("≈ 375 milj. €/v")**
+- **Yhteensä = 340,6 M€/v ("≈ 341 milj. €/v")**

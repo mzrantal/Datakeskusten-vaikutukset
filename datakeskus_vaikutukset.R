@@ -127,18 +127,21 @@ P <- list(
   rak_kiinteistovero_os = 0.5,
 
   # --- Käyttövaihe: työllisyys ----------------------------------------------
-  # Suorat työntekijät (henkilöstö ja ylläpito) per 12 mrd. € [M] - osuu
-  # lähelle Googlen Haminan datakeskuksen todellista työllisyyttä (n. 400-500
-  # henkilöä / n. 4,5 mrd. € kumulatiivista investointia vuodesta 2009 ≈
-  # 89-111 htv/mrd. €), joten tätä ei muuteta.
-  kaytto_suorat_12      = c(500, 1000, 1500),
+  # Suorat työntekijät (henkilöstö ja ylläpito) per 12 mrd. €. PÄIVITETTY
+  # käyttäjän omalla oletuksella: 33 mrd. €:n keskim. skenaarion suora
+  # työllisyys asetettu 2 000 htv:hen (aiempi 2 750, Googlen Haminan
+  # datakeskuksen työllisyyteen perustunut n. 400-500 henkilöä / 4,5 mrd. €
+  # -arvio). Kaikki kolme skenaariota skaalattu samalla kertoimella
+  # 2000/2750 = 8/11 ≈ 0,7273, jotta skenaarioiden keskinäinen suhde (1:2:3)
+  # säilyy. [O, käyttäjän päivittämä oletus]
+  kaytto_suorat_12      = c(500, 1000, 1500) * (2000 / 2750),
   # Kokonaistyöllisyys (suora + epäsuora) htv / mrd. € / vuosi. Epäsuora
   # osuus = suora x 1,2 (Googlen oman Deloitte-selvityksen rakennusvaiheen
   # suhdeluku 2024 Hamina-laajennuksesta: 1 900 suoraa / 1 650 epäsuoraa +
-  # 640 indusoitua ≈ 1,2x suorasta). Korvaa muistion alkuperäisen n. 5-6x
-  # -kertoimen, joka antoi epäuskottavan korkeita (n. 625-825 htv/mrd. €)
-  # lukuja Haminan todelliseen työllisyyteen verrattuna. [O, uudelleenarvioitu]
-  kaytto_htv_per_mrd    = c(500, 1000, 1500) / 12 * 2.2,
+  # 640 indusoitua ≈ 1,2x suorasta). Skaalattu samalla 2000/2750-kertoimella
+  # kuin kaytto_suorat_12, jotta 2,2x-suhde (suora:kokonais) säilyy ennallaan.
+  # [O, uudelleenarvioitu + käyttäjän päivittämä oletus]
+  kaytto_htv_per_mrd    = c(500, 1000, 1500) * (2000 / 2750) / 12 * 2.2,
   # Henkilöstö- ja ylläpitokulu, € / htv (1 000 htv = 100 M€) [M]
   henkilostokulu_htv    = c(100000, 100000, 100000),
   # Palkkasummat käyttövaiheessa, M€ / v per 12 mrd. €. KORJATTU: aiempi
@@ -151,11 +154,14 @@ P <- list(
   # taulukolla ("Tulovero, Käyttövaihe": 500x60 t€/1000x70 t€/1500x80 t€),
   # joka on jo mallin kaytto_suorat_12:n ja kaytto_tulovero_12:n lähde.
   # 30 = 500x60 000; 70 = 1000x70 000; 120 = 1500x80 000 [M, korjattu
-  # kaytto_suorat_12:n kanssa johdonmukaiseksi]
-  kaytto_palkat_suorat_12   = c(30, 70, 120),
+  # kaytto_suorat_12:n kanssa johdonmukaiseksi]. Skaalattu kertoimella
+  # 2000/2750, jotta per-työntekijä-palkkaoletus (60/70/80 t€) säilyy
+  # muuttumattomana kaytto_suorat_12:n pienennyttyä. [O, käyttäjän
+  # päivittämä oletus]
+  kaytto_palkat_suorat_12   = c(30, 70, 120) * (2000 / 2750),
   # Epäsuora palkkasumma = suora x 1,2 (sama Deloitte-pohjainen kerroin kuin
   # yllä, ks. kaytto_htv_per_mrd). [O, uudelleenarvioitu]
-  kaytto_palkat_epasuor_12  = c(30, 70, 120) * 1.2,
+  kaytto_palkat_epasuor_12  = c(30, 70, 120) * (2000 / 2750) * 1.2,
 
   # --- Käyttövaihe: sähkö ja liiketoiminta ----------------------------------
   # Sähköteho MW / mrd. € koko investoinnista (IT-laitteet mukaan lukien).
@@ -206,8 +212,10 @@ P <- list(
   # eika 50 000 e:n efektiivinen veroprosentti (9 362 e) ole suoraan
   # sovellettavissa eri palkkatasolle. Todennakoisesti samansuuntaisesti
   # yliarvioitu kunnes vastaava efektiivinen veroprosentti saadaan myos
-  # tälle palkkahaarukalle. [M, laajennettu O]
-  kaytto_tulovero_12    = c(17.6, 44.22, 80.3), # suorat + epäsuorat [M/O]
+  # tälle palkkahaarukalle. [M, laajennettu O]. Skaalattu kertoimella
+  # 2000/2750 kaytto_suorat_12:n pienennyksen mukana, jotta per-työntekijä-
+  # veroaste säilyy muuttumattomana. [O, käyttäjän päivittämä oletus]
+  kaytto_tulovero_12    = c(17.6, 44.22, 80.3) * (2000 / 2750), # suorat + epäsuorat [M/O]
   kaytto_tulovero_valtio = c(5.9 / 8, 15.3 / 20.1, 28.2 / 36.5), # [M]
   # Kiinteistöjen verotusarvo per 12 mrd. € (M€) ja veroprosentti [M]
   verotusarvo_12        = c(1500, 1750, 2000),

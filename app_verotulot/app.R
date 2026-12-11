@@ -64,9 +64,10 @@ RAK_HTV_PER_MRD <- 1231          # Google, kaikki työllisyys
 VERO_PER_HTV    <- 9362          # €, 50 000 € palkka, Vero.fi 2026
 RAK_YHTEISO_12  <- 33.75         # M€, urakoitsijat ja toimittajat (18 %)
 RAK_ALV_12      <- 33            # M€
-KAYTTO_TV_12    <- 44.22         # M€/v, suorat + epäsuorat
+SUORAT_SKAALA   <- 2000 / 2750   # käyttövaiheen suorat 2 000 htv / 33 mrd. € (aiempi 2 750)
+KAYTTO_TV_12    <- 44.22 * SUORAT_SKAALA  # M€/v, suorat + epäsuorat
 KAYTTO_ALV_12   <- 7             # M€/v
-SUORAT_HTV_12   <- 1000          # käyttövaiheen suorat htv / 12 mrd. €
+SUORAT_HTV_12   <- 1000 * SUORAT_SKAALA   # käyttövaiheen suorat htv / 12 mrd. €
 HENKILOSTOKULU  <- 100000        # € / suora htv
 
 # -----------------------------------------------------------------------------

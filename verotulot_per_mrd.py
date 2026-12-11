@@ -16,7 +16,8 @@ rak_vuodet = 2
 mw = inv * 30                   # MW / mrd. €
 mwh = mw * 0.85 * 8760          # sähkönkulutus, MWh/v
 sahkon_hinta = 60               # €/MWh
-henkilosto = k * 1000 * 100_000 / 1e6   # suorat htv × 100 t€, M€
+SUORAT_SKAALA = 2000 / 2750           # käyttövaiheen suora työllisyys 2 750 -> 2 000 htv / 33 mrd. €
+henkilosto = k * 1000 * SUORAT_SKAALA * 100_000 / 1e6   # suorat htv × 100 t€, M€
 opex = mwh * sahkon_hinta / 1e6 + henkilosto
 voittolisa = 0.05
 yhteisoveroaste = 0.18
@@ -33,7 +34,7 @@ rak = {
     "Sähkövero": 0.0,
 }
 kaytto = {
-    "Tulovero": k * 44.22,
+    "Tulovero": k * 44.22 * SUORAT_SKAALA,
     "Yhteisövero": opex * voittolisa * yhteisoveroaste,
     "Arvonlisävero (netto)": k * 7,
     "Kiinteistövero": kv_v,
@@ -137,7 +138,7 @@ tallenna(fig, "verotulot_muutokset_per_mrd")
 # Suorien osuus tuloverosta: käyttövaiheessa palkkasumman suhteessa (suorat 84, muut 100,8
 # M€ / 12 mrd. €), rakennusvaiheessa 1/2,2 (Deloitte: epäsuora+indusoitu = 1,2 × suora).
 # ALV syntyy kokonaan palkkojen kulutuksesta -> luetaan epäsuoraksi/kerrannaisvaikutukseksi.
-os_suora_k = 84 / (84 + 100.8)
+os_suora_k = 1 / 2.2  # suorien palkkojen osuus (70 vs 84 M€ × skaala)
 tv_suora_k = kaytto["Tulovero"] * os_suora_k
 tv_epas_k = kaytto["Tulovero"] - tv_suora_k
 alv_epas_tyontek = kaytto["Arvonlisävero (netto)"] * (1 - os_suora_k)  # epäsuorien työntekijöiden kulutus

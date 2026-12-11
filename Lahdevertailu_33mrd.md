@@ -65,14 +65,20 @@ vaan osoittaa mistä oman mallin luku on peräisin.
 
 | Mittari | Oma malli (teema) | Oma panos-tuotos-selvitys | Ramboll (alkuperäinen, skaalattu) | VTT (2026, skaalattu) | Google / toteutunut |
 |---|---|---|---|---|---|
-| **Arvonlisäys** | 0,93 mrd. €/v (0,58–1,39) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
-| **Työllisyys** | 6 050 htv/v (2 842–9 900) | 2 870–2 990 htv/v (vain sähkötoimialan epäsuora + suorat)² | 23 925 htv/v | ei ilmoitettu | 2 750 htv/v (suorat, Haminan toteutunut suhde) |
-| **Verotulot** | 375 milj. €/v (242–560) | ei laskettu erikseen² | n. 687 milj. €/v (epävarma, ks. huomautus) | n. 153 milj. €/v (vain sähkövero, johdettu VTT:n energialuvusta) | n. 22–38 milj. €/v (vain yhteisövero, Google Finlandin toteutunut, skaalattu) |
+| **Arvonlisäys** | 0,76 mrd. €/v (0,43–1,23) | ei laskettu erikseen² | n. 8,25 mrd. €/v (liikevaihto, ei sama käsite kuin arvonlisäys) | ei ilmoitettu | ei ilmoitettu |
+| **Työllisyys** | 4 400 htv/v (2 067–7 200) | 2 870–2 990 htv/v (vain sähkötoimialan epäsuora + suorat)² | 23 925 htv/v | ei ilmoitettu | 2 000 htv/v (suorat)³ |
+| **Verotulot** | 341 milj. €/v (229–492) | ei laskettu erikseen² | n. 687 milj. €/v (epävarma, ks. huomautus) | n. 153 milj. €/v (vain sähkövero, johdettu VTT:n energialuvusta) | n. 22–38 milj. €/v (vain yhteisövero, Google Finlandin toteutunut, skaalattu) |
 
 ² Panos-tuotos-selvitys kattaa käyttövaiheessa vain sähkön toimitusketjun
 kautta syntyvän epäsuoran työllisyyden – ei koko Deloitte-kertoimen
 laajuutta eikä arvonlisäystä/verotuloja, koska suppea laskelma olisi
 antanut harhaanjohtavan alhaisen luvun (ks. `panostuotosmalli.md`, luku 5).
+
+³ Tämä ei ole riippumaton tarkistus: oman mallin kaytto_suorat_12-parametri on
+alun perin kalibroitu vastaamaan suuruusluokaltaan juuri tätä Googlen
+Haminan datakeskuksen raportoitua, toteutunutta suoraa työllisyyttä (ks.
+pääasiakirjan "Käyttövaihe"-kappale) – sarake siis osoittaa mistä oman
+mallin luku on peräisin, ei vahvista sitä erikseen.
 
 **Skaalausperusteet ja huomiot:**
 - **Oma malli**: kuten yllä, käyttövaihe vuositasolla.

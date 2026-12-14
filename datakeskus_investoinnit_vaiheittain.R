@@ -120,6 +120,6 @@ kuvio <- ggplot(yhteenveto, aes(x = Valmistuminen, y = Investointi_mrd, fill = V
 
 print(kuvio)
 
-ulostulo <- file.path(skriptin_kansio(), "datakeskus_investoinnit_vaiheittain.png")
+ulostulo <- file.path(skriptin_kansio(), "Kuvat", "datakeskus_investoinnit_vaiheittain.png")
 ggsave(ulostulo, kuvio, width = 9.5, height = 6, dpi = 150, bg = "white", device = png, type = "cairo")
 cat(sprintf("\nKuvio tallennettu: %s\n", ulostulo))

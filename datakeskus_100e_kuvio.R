@@ -103,7 +103,7 @@ kuvio <- ggplot(data, aes(x = y, y = maara, fill = osa)) +
 
 print(kuvio)
 
-ulostulo <- file.path(skriptin_kansio(), "datakeskus_100e_kuvio.png")
+ulostulo <- file.path(skriptin_kansio(), "Kuvat", "datakeskus_100e_kuvio.png")
 ggsave(ulostulo, kuvio, width = 8.5, height = 4.5, dpi = 150, bg = "white", device = png, type = "cairo")
 cat(sprintf("\nKuvio tallennettu: %s\n", ulostulo))
 cat(sprintf("Kotimainen rakennustyo: %.2f e, Tuotu IT-laitteisto: %.2f e\n", kotim_inv, tuonti_inv))

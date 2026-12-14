@@ -122,7 +122,7 @@ kuvio1 <- ggplot(il_df, aes(x = x, y = Mrd, fill = Laji)) +
   ) +
   TEEMA +
   theme(axis.text.x = element_text(size = 12), plot.title = element_text(face = "bold", size = 15))
-tallenna("datakeskus_investointilajit_33mrd.png", kuvio1, leveys = 8.5, korkeus = 7)
+tallenna("Kuvat/datakeskus_investointilajit_33mrd.png", kuvio1, leveys = 8.5, korkeus = 7)
 
 # =============================================================================
 # Kuvio 2: BKT-vaikutus, rakennusvaihe (kertaluonteinen) vs. käyttövaihe
@@ -155,7 +155,7 @@ kuvio2 <- ggplot(bkt_df, aes(x = Vaihe, y = Keskimmäinen)) +
     caption = "Huom: rakennusvaihe (kertaluonteinen koko rakennusaika) ja käyttövaihe (jatkuva, vuodessa)\nEIVÄT ole suoraan yhteenlaskettavissa - eri aikayksiköt. Lähde: datakeskus_vaikutukset.R"
   ) +
   TEEMA
-tallenna("datakeskus_bkt_vaikutus_33mrd.png", kuvio2, leveys = 8.5)
+tallenna("Kuvat/datakeskus_bkt_vaikutus_33mrd.png", kuvio2, leveys = 8.5)
 
 # =============================================================================
 # Kuvio 3: Verotulot, rakennusvaihe vs. käyttövaihe, valtio/kunnat-jako,
@@ -202,6 +202,6 @@ kuvio3 <- ggplot(vero_keskimm, aes(x = Vaihe, y = Milj, fill = Saaja)) +
     caption = "Rakennusvaihe: kertaluonteinen koko rakennusajalta. Käyttövaihe: jatkuva, vuodessa\n(sis. sähköveron). Nämä EIVÄT ole suoraan yhteenlaskettavissa. Lähde: datakeskus_vaikutukset.R"
   ) +
   TEEMA
-tallenna("datakeskus_verotulot_33mrd.png", kuvio3, leveys = 9)
+tallenna("Kuvat/datakeskus_verotulot_33mrd.png", kuvio3, leveys = 9)
 
 cat("\nValmis. Kaikki kolme 33 mrd. €:n kuviota tallennettu skriptin kansioon.\n")

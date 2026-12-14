@@ -244,7 +244,7 @@ kuvio1 <- ggplot(il_df, aes(x = Vuosi, y = Mrd, fill = Laji)) +
     caption = "Lähde: Dataikkuna (xlsx) + Datakeskusten_vaikutus_Suomen_talouteenV3 (docx)"
   ) +
   TEEMA
-tallenna("datakeskus_investointilajit_2027_2028.png", kuvio1, leveys = 9.5)
+tallenna("Kuvat/datakeskus_investointilajit_2027_2028.png", kuvio1, leveys = 9.5)
 
 # --- Kuvio 2: BKT-vaikutus vuosittain, skenaarioiden vaihteluväli ----------
 bkt_df <- bind_rows(lapply(VUODET, function(v) {
@@ -272,7 +272,7 @@ kuvio2 <- ggplot(bkt_df, aes(x = Vuosi, y = Keskimmäinen)) +
     caption = "Rakennusvaiheen kertaluonteinen vaikutus (I + C - M) - ei käyttövaiheen jatkuvia vaikutuksia.\nLähde: datakeskus_vaikutukset.R (Datakeskusten_vaikutus_Suomen_talouteenV3.docx)"
   ) +
   TEEMA
-tallenna("datakeskus_bkt_vaikutus_2027_2028.png", kuvio2, leveys = 8.5)
+tallenna("Kuvat/datakeskus_bkt_vaikutus_2027_2028.png", kuvio2, leveys = 8.5)
 
 # --- Kuvio 3: Verotulot vuosittain, valtio/kunnat, skenaarioiden vaihteluväli
 vero_df <- bind_rows(lapply(VUODET, function(v) {
@@ -313,6 +313,6 @@ kuvio3 <- ggplot(vero_keskimm, aes(x = Vuosi, y = Milj, fill = Saaja)) +
     caption = "Rakennusvaiheen kertaluonteinen verotulo (yhteisövero, netto-ALV, tulovero, kiinteistövero) -\nei käyttövaiheen jatkuvaa sähköveroa ym. Lähde: datakeskus_vaikutukset.R"
   ) +
   TEEMA
-tallenna("datakeskus_verotulot_2027_2028.png", kuvio3, leveys = 8.5)
+tallenna("Kuvat/datakeskus_verotulot_2027_2028.png", kuvio3, leveys = 8.5)
 
 cat("\nValmis. Kaikki kolme kuviota tallennettu skriptin kansioon.\n")
